@@ -49,6 +49,7 @@ Hay comentarios `PENDIENTE` en `web/index.html` donde encajan:
 
 ## Notas técnicas
 
+- Las fotos se sirven en WebP, con una versión de 800 px para móvil (`-800.webp`). Los JPG se mantienen para la vista previa al compartir el enlace. Para añadir una foto nueva: `cwebp -q 78 foto.jpg -o foto.webp` y `cwebp -q 75 -resize 800 0 foto.jpg -o foto-800.webp`.
 - Las tipografías se cargan desde Google Fonts. Para no enviar la IP de los visitantes a Google, se pueden descargar y servir desde la propia web.
 - No hay cookies ni analítica, así que no hace falta aviso de cookies. Si se añade Google Analytics, habrá que poner uno.
 - Para probarla en local con el mismo comportamiento que en Cloudflare: `npx wrangler dev` y abrir http://localhost:8787.
