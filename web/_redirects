@@ -1,0 +1,15 @@
+# Direcciones de la web antigua → secciones de la nueva (301 permanentes)
+/index.html                  /                      301
+/que-hacemos.html            /#servicios            301
+/que-hacemos                 /#servicios            301
+/trabajos-realizados.html    /#obras                301
+/trabajos-realizados         /#obras                301
+/contacto.html               /#llamar               301
+/contacto                    /#llamar               301
+/aviso-legal.html            /aviso-legal           301
+/politica-de-privacidad.html /politica-de-privacidad 301
+/politica-de-cookies.html    /politica-de-cookies   301
+/gracias.html                /gracias               301
+
+# Dominio sin www → con www
+https://bombeosdehormigoncasas.com/*  https://www.bombeosdehormigoncasas.com/:splat  301!
