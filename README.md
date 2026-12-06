@@ -7,7 +7,7 @@ La web está en la carpeta `web/`: HTML y CSS sin dependencias. Se publica en Cl
 | Archivo | Para qué |
 |---|---|
 | `web/index.html` | La web de una sola página |
-| `web/styles.css` | Estilos |
+| `web/assets/` | Estilos y scripts del sistema de diseño de Taste Skill (no editar: se copian tal cual de la skill) |
 | `web/img/` | 6 fotos de obra sacadas de la web actual |
 | `web/aviso-legal.html`, `web/politica-de-privacidad.html`, `web/politica-de-cookies.html` | Páginas legales (mismas direcciones que la web antigua) |
 | `web/404.html` | Página de error |
@@ -15,7 +15,19 @@ La web está en la carpeta `web/`: HTML y CSS sin dependencias. Se publica en Cl
 | `web/robots.txt`, `web/sitemap.xml`, `web/favicon.svg` | SEO e icono |
 | `wrangler.jsonc` | Configuración de Cloudflare: publica `web/` y usa `404.html` para las páginas que no existen |
 
-La web no tiene formularios: el botón «Que me llamen» abre WhatsApp con un mensaje ya escrito.
+La web no tiene formularios: el enlace «Que te llamemos» abre WhatsApp con un mensaje ya escrito. En el móvil, una barra fija abajo lleva a llamar.
+
+## Diseño con Taste Skill
+
+La web está hecha con la skill [Taste Skill](https://www.tasteskill.dev/) (`design-taste-frontend`, versión 2.5.1), instalada en `.claude/skills/design-taste-frontend/`. Esa carpeta no está en el repositorio (pesa 39 MB); para instalarla en otro ordenador:
+
+```bash
+npx skills add Leonxlnx/taste-skill
+```
+
+Lo que se repartió al aplicarla: tipo de negocio «service», portada partida con foto, paleta «acero y naranja», tipografía Instrument Sans, botones «block», cabecera centrada, cierre oscuro y una secuencia de pasos fija al hacer scroll en «Cómo trabajamos».
+
+Excepciones a las reglas de la skill, anotadas en `.taste-skill/waivers.json` (archivo local, fuera del repositorio): el teléfono real aparece en los botones (la skill prohíbe teléfonos en sus webs de ejemplo) y la prueba que alarga el titular de la portada.
 
 ## Antes de publicar en el dominio
 
@@ -49,6 +61,7 @@ Hay comentarios `PENDIENTE` en `web/index.html` donde encajan:
 
 ## Notas técnicas
 
+- No se editan los archivos de `web/assets/`: el control de la skill comprueba que sean idénticos a los suyos. Los estilos propios de la página van en el `<style>` de `index.html`.
 - Las tipografías se cargan desde Google Fonts. Para no enviar la IP de los visitantes a Google, se pueden descargar y servir desde la propia web.
 - No hay cookies ni analítica, así que no hace falta aviso de cookies. Si se añade Google Analytics, habrá que poner uno.
 - Para probarla en local con el mismo comportamiento que en Cloudflare: `npx wrangler dev` y abrir http://localhost:8787.
