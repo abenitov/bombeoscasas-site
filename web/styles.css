@@ -160,13 +160,6 @@ figure { margin: 0; display: flex; flex-direction: column; gap: 10px; }
 .otros-contactos { display: flex; flex-direction: column; gap: 10px; font-size: 16px; }
 .formulario { background: var(--blanco); border: 1px solid var(--linea); border-radius: 3px; padding: 32px; display: flex; flex-direction: column; gap: 18px; align-self: end; }
 .formulario h3 { font-size: 30px; line-height: 1.05; }
-.campo { display: flex; flex-direction: column; gap: 6px; }
-.campo label { font-family: var(--f-datos); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--gris); }
-.campo input { font: inherit; font-size: 18px; padding: 12px 14px; border: 1.5px solid #C4CAC8; border-radius: 3px; background: var(--blanco); color: var(--tinta); min-height: 52px; }
-.campo input:focus { outline: 3px solid var(--naranja); outline-offset: 1px; border-color: var(--tinta); }
-.casilla { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; color: var(--gris); }
-.casilla input { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--naranja-texto); flex: none; }
-.oculto { display: none; }
 
 /* Pie */
 .pie-web { background: var(--asfalto); color: #AEB6BA; font-size: 15px; }
@@ -216,4 +209,11 @@ figure { margin: 0; display: flex; flex-direction: column; gap: 10px; }
   .portada .in { padding-top: 310px; }
   .acciones .boton { width: 100%; }
   .formulario { padding: 24px; }
+}
+
+/* Menú en pantallas medianas */
+.menu a, .boton { white-space: nowrap; }
+@media (max-width: 1140px) and (min-width: 961px) {
+  .menu { gap: 18px; font-size: 15px; }
+  .marca-sub { display: none; }
 }

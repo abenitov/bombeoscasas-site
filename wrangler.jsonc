@@ -1,0 +1,9 @@
+{
+  "name": "bombeoscasas-site",
+  "compatibility_date": "2026-11-20",
+  "assets": {
+    "directory": "./web",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

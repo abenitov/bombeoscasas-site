@@ -282,18 +282,14 @@
         <span class="apagado">Calle Panaderos, 14, 1.º · 47004 Valladolid</span>
       </div>
     </div>
-    <form class="formulario" name="llamada" method="POST" action="/gracias" data-netlify="true" netlify-honeypot="web">
-      <input type="hidden" name="form-name" value="llamada">
-      <p class="oculto"><label>No rellenar: <input name="web"></label></p>
+    <div class="formulario">
       <h3>¿No puedes hablar ahora?</h3>
-      <p class="apagado">Déjanos tu teléfono y te llamamos nosotros.</p>
-      <div class="campo">
-        <label for="telefono">Tu teléfono</label>
-        <input id="telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" placeholder="600 000 000" required pattern="[0-9 +]{9,15}">
-      </div>
-      <label class="casilla" for="privacidad"><input id="privacidad" name="privacidad" type="checkbox" required> <span>He leído la <a href="/politica-de-privacidad">política de privacidad</a>.</span></label>
-      <button class="boton boton-oscuro" type="submit">Que me llamen</button>
-    </form>
+      <p class="apagado">Mándanos un WhatsApp y te llamamos nosotros en cuanto podamos.</p>
+      <a class="boton boton-oscuro" href="https://wa.me/34619909590?text=Hola%2C%20%C2%BFme%20pod%C3%A9is%20llamar%3F%20Es%20para%20un%20bombeo%20de%20hormig%C3%B3n.">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>
+        Que me llamen
+      </a>
+    </div>
   </div>
 </section>
 
@@ -316,7 +312,7 @@
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>
     WhatsApp
   </a>
-  <a href="#llamar">
+  <a href="https://wa.me/34619909590?text=Hola%2C%20%C2%BFme%20pod%C3%A9is%20llamar%3F%20Es%20para%20un%20bombeo%20de%20hormig%C3%B3n.">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h11M3 12h7M3 19h5"/><path d="M20 15.5v2a1.4 1.4 0 0 1-1.5 1.4 13 13 0 0 1-5.8-2 12.7 12.7 0 0 1-4-4"/><polyline points="15 3 21 3 21 9"/></svg>
     Te llamamos
   </a>
